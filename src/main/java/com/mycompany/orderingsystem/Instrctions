@@ -1,0 +1,23 @@
+Step 1: Start the program
+        (Program should show 2 menu options)
+
+Step 2: Select a restaurant by inserting a number
+        (e.g: enter 1 for Meat house menu or 2 for Green Bowl menu)
+
+Step 3: Once you have selected a restaurant pick a menu option
+        Use a capital F and a number after for food and a capital D and a number for a drink
+        (e.g F1 for a meal and D3 for a drink)
+
+Step 4: Once you have selected an item the program will ask you the quantity (the quantity is the amount of meals or drinks you would want)
+        (e.g [Enter quantity: 2])
+
+Step 5: step 3 and 4 will repeat until the user enters back
+
+Step 6: When user enters back you will be shown the order summary and the system will ask you for delivery distance. Once you get the order distance enter any distance in kilometers
+        (e.g enter 4.7)
+        once you entered a number it program will give you a fee delivery fee based the distance you entered
+
+Step 7: You will be taken back to the main menu and have the option to order more or proceed to checkout
+        (if you want to order again steps 2-6 will be repeated)
+
+Step 8: Once at checkout you will receive a random security pin and  the total price of the order including delivery then program will stop running
